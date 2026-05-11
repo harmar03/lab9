@@ -1,4 +1,8 @@
 {
+	"scripts": {
+		"start": "servor src index.html 8080",
+		"deploy": "gh-pages -d src"
+	},
 	"dependencies": {
 		"servor": "^4.0.2"
 	},
